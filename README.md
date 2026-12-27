@@ -27,11 +27,21 @@ Only add entries after the advisory is public. -->
 
 Merged:
 
-- OWASP Cheat Sheet Series —
-  [#3349](https://github.com/OWASP/CheatSheetSeries/pull/3349) (MFA cheat sheet:
-  NIST SP 800-63-3 to SP 800-63B-4 references) and
-  [#3351](https://github.com/OWASP/CheatSheetSeries/pull/3351) (Authorization
-  cheat sheet: OWASP Top 10:2025 references).
+- OWASP Cheat Sheet Series — 10 merged PRs keeping cheat sheets current
+  with the standards they cite (NIST SP 800-63B-4, OWASP Top 10:2025,
+  OWASP API Security Top 10:2023, current RFCs):
+  [#3349](https://github.com/OWASP/CheatSheetSeries/pull/3349),
+  [#3351](https://github.com/OWASP/CheatSheetSeries/pull/3351),
+  [#3357](https://github.com/OWASP/CheatSheetSeries/pull/3357),
+  [#3358](https://github.com/OWASP/CheatSheetSeries/pull/3358),
+  [#3359](https://github.com/OWASP/CheatSheetSeries/pull/3359),
+  [#3367](https://github.com/OWASP/CheatSheetSeries/pull/3367),
+  [#3368](https://github.com/OWASP/CheatSheetSeries/pull/3368),
+  [#3369](https://github.com/OWASP/CheatSheetSeries/pull/3369),
+  [#3370](https://github.com/OWASP/CheatSheetSeries/pull/3370),
+  [#3371](https://github.com/OWASP/CheatSheetSeries/pull/3371).
+- [OWASP AI Security and Privacy Guide #353](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/353)
+  — link-checker user-agent handling.
 
 Under review:
 
@@ -39,7 +49,7 @@ Under review:
 - [prowler-cloud/prowler#13913](https://github.com/prowler-cloud/prowler/pull/13913) — Bedrock guardrail content/prompt-attack filters check (CIS AWS 7.2.4).
 - [cloud-custodian/cloud-custodian#11467](https://github.com/cloud-custodian/cloud-custodian/pull/11467), [#11468](https://github.com/cloud-custodian/cloud-custodian/pull/11468) — ECS set-state across clusters; test environment loading.
 - [OWASP/MCP-Security-Testing-Guide#74](https://github.com/OWASP/MCP-Security-Testing-Guide/pull/74) — MCP ATLAS taxonomy mappings refresh.
-- [OWASP/www-project-ai-security-and-privacy-guide#353](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/353) — link-checker user-agent handling.
+- OWASP Cheat Sheet Series [#3360](https://github.com/OWASP/CheatSheetSeries/pull/3360) (CSRF: RFC 6265bis) and [#3372](https://github.com/OWASP/CheatSheetSeries/pull/3372) (GraphQL: API Security Top 10:2023).
 - [GenAI-Security-Project/crosswalk#477](https://github.com/GenAI-Security-Project/crosswalk/pull/477) — DSGAI entry titles aligned to the official 2026 v1.0.
 
 Open issues: OWASP Cheat Sheet Series
@@ -49,10 +59,6 @@ proposal), AISVS [#1296](https://github.com/OWASP/AISVS/issues/1296), ASVS
 
 ## Selected projects
 
-- **[grc-control-mapping](https://github.com/GarciaVillenaLuis/grc-control-mapping)** —
-  ISO 27001:2022 / NIST CSF 2.0 / DORA control mapping as versioned CSV/JSON,
-  with a coverage script. Where ISO evidence already answers DORA, and where
-  it does not.
 - **[threat-intel-watcher](https://github.com/GarciaVillenaLuis/threat-intel-watcher)** —
   vulnerability prioritisation with real data: CISA KEV catalogue plus FIRST
   EPSS scores, as a dated, actionable report.
