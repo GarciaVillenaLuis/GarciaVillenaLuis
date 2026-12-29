@@ -1,6 +1,6 @@
 # Luis García Villena
 
-**Security Transformation Analyst @ Accenture** · Málaga, Spain ·
+**Security Transformation Analyst @Accenture** · Málaga, Spain ·
 [LinkedIn](https://www.linkedin.com/in/luis-garcia-villena/)
 
 Cybersecurity GRC and transformation by day — ISO 27001, NIST CSF 2.0, DORA,
