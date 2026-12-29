@@ -27,7 +27,7 @@ Only add entries after the advisory is public. -->
 
 Merged:
 
-- OWASP Cheat Sheet Series — 10 merged PRs keeping cheat sheets current
+- OWASP Cheat Sheet Series — 12 merged PRs keeping cheat sheets current
   with the standards they cite (NIST SP 800-63B-4, OWASP Top 10:2025,
   OWASP API Security Top 10:2023, current RFCs):
   [#3349](https://github.com/OWASP/CheatSheetSeries/pull/3349),
@@ -39,7 +39,9 @@ Merged:
   [#3368](https://github.com/OWASP/CheatSheetSeries/pull/3368),
   [#3369](https://github.com/OWASP/CheatSheetSeries/pull/3369),
   [#3370](https://github.com/OWASP/CheatSheetSeries/pull/3370),
-  [#3371](https://github.com/OWASP/CheatSheetSeries/pull/3371).
+  [#3371](https://github.com/OWASP/CheatSheetSeries/pull/3371),
+  [#3360](https://github.com/OWASP/CheatSheetSeries/pull/3360),
+  [#3372](https://github.com/OWASP/CheatSheetSeries/pull/3372).
 - [OWASP AI Security and Privacy Guide #353](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/353)
   — link-checker user-agent handling.
 
@@ -49,13 +51,12 @@ Under review:
 - [prowler-cloud/prowler#13913](https://github.com/prowler-cloud/prowler/pull/13913) — Bedrock guardrail content/prompt-attack filters check (CIS AWS 7.2.4).
 - [cloud-custodian/cloud-custodian#11467](https://github.com/cloud-custodian/cloud-custodian/pull/11467), [#11468](https://github.com/cloud-custodian/cloud-custodian/pull/11468) — ECS set-state across clusters; test environment loading.
 - [OWASP/MCP-Security-Testing-Guide#74](https://github.com/OWASP/MCP-Security-Testing-Guide/pull/74) — MCP ATLAS taxonomy mappings refresh.
-- OWASP Cheat Sheet Series [#3360](https://github.com/OWASP/CheatSheetSeries/pull/3360) (CSRF: RFC 6265bis) and [#3372](https://github.com/OWASP/CheatSheetSeries/pull/3372) (GraphQL: API Security Top 10:2023).
+- [OWASP/AISVS#1303](https://github.com/OWASP/AISVS/pull/1303) — NIST SP 800-63-4 and unversioned OAuth 2.1 references in the 1.02-dev guide.
 - [GenAI-Security-Project/crosswalk#477](https://github.com/GenAI-Security-Project/crosswalk/pull/477) — DSGAI entry titles aligned to the official 2026 v1.0.
 
-Open issues: OWASP Cheat Sheet Series
-[#3299](https://github.com/OWASP/CheatSheetSeries/issues/3299) (new cheat-sheet
-proposal), AISVS [#1296](https://github.com/OWASP/AISVS/issues/1296), ASVS
-[#3490](https://github.com/OWASP/ASVS/issues/3490).
+Open issue: OWASP AISVS
+[#1296](https://github.com/OWASP/AISVS/issues/1296), addressed by PR #1303
+above.
 
 ## Selected projects
 
