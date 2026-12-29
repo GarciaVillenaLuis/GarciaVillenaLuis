@@ -10,6 +10,30 @@ verification: every finding below is public and checkable.
 
 ## Published security research
 
+Coordinated disclosure in [jaylfc/taOS](https://github.com/jaylfc/taOS),
+fixed in 1.0.0-beta.64, credited as reporter:
+
+- [GHSA-5v49-gw4w-wc4m](https://github.com/jaylfc/taOS/security/advisories/GHSA-5v49-gw4w-wc4m)
+  — Missing admin authorization on userspace app lifecycle routes and
+  pre-trust-check `first-party` bundle overwrite/deletion. CWE-862, CWE-73,
+  CWE-269, CVSS 8.8 (High).
+- [GHSA-jg2p-qgr7-8ccm](https://github.com/jaylfc/taOS/security/advisories/GHSA-jg2p-qgr7-8ccm)
+  — Same-origin stored XSS via `.taostheme` assets (`script-src 'self'`
+  bypass) and missing admin authorization on theme routes. CWE-79, CWE-862,
+  CWE-434, CVSS 8.0 (High).
+
+Coordinated disclosure in
+[zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp):
+
+- [GHSA-868c-626m-7m44](https://github.com/zereight/gitlab-mcp/security/advisories/GHSA-868c-626m-7m44)
+  — SSE DNS rebinding (Host/Origin) guard bypassed when
+  `MCP_TRUST_PROXY=true` via self-trusted `Forwarded` / `X-Forwarded-Host`
+  headers. CWE-348, CWE-290, CVSS 6.8 (Medium).
+- [GHSA-444j-hx6f-vvpw](https://github.com/zereight/gitlab-mcp/security/advisories/GHSA-444j-hx6f-vvpw)
+  — `orbit_query` bypasses `GITLAB_ALLOWED_PROJECT_IDS` / session project
+  scope when `ENABLE_STRICT_PROJECT_SCOPE` is not enabled. CWE-863,
+  CVSS 4.3 (Medium).
+
 Coordinated disclosure in [Archmonger/django-dbbackup](https://github.com/Archmonger/django-dbbackup),
 fixed in releases after 5.4.5:
 
