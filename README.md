@@ -8,10 +8,13 @@ IAM governance, third-party risk and cloud security. Defensive open-source
 security research in my own time, using agentic AI workflows with human
 verification: every finding below is public and checkable.
 
+**6 published GHSA advisories (2 High) · 12 merged OWASP PRs ·
+contributions under review in Prowler, Cloud Custodian and OWASP.**
+
 ## Published security research
 
-Coordinated disclosure in [jaylfc/taOS](https://github.com/jaylfc/taOS),
-fixed in 1.0.0-beta.64, credited as reporter:
+Coordinated disclosure in [jaylfc/taOS](https://github.com/jaylfc/taOS)
+(Dec 2026), fixed in 1.0.0-beta.64, credited as reporter:
 
 - [GHSA-5v49-gw4w-wc4m](https://github.com/jaylfc/taOS/security/advisories/GHSA-5v49-gw4w-wc4m)
   — Missing admin authorization on userspace app lifecycle routes and
@@ -23,7 +26,7 @@ fixed in 1.0.0-beta.64, credited as reporter:
   CWE-434, CVSS 8.0 (High).
 
 Coordinated disclosure in
-[zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp):
+[zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) (Dec 2026):
 
 - [GHSA-868c-626m-7m44](https://github.com/zereight/gitlab-mcp/security/advisories/GHSA-868c-626m-7m44)
   — SSE DNS rebinding (Host/Origin) guard bypassed when
@@ -34,8 +37,8 @@ Coordinated disclosure in
   scope when `ENABLE_STRICT_PROJECT_SCOPE` is not enabled. CWE-863,
   CVSS 4.3 (Medium).
 
-Coordinated disclosure in [Archmonger/django-dbbackup](https://github.com/Archmonger/django-dbbackup),
-fixed in releases after 5.4.5:
+Coordinated disclosure in [Archmonger/django-dbbackup](https://github.com/Archmonger/django-dbbackup)
+(Dec 2026), fixed in releases after 5.4.5:
 
 - [GHSA-j7cp-v8ch-9f9w](https://github.com/Archmonger/django-dbbackup/security/advisories/GHSA-j7cp-v8ch-9f9w)
   — Arbitrary module import and secret forwarding via untrusted `.metadata`
@@ -71,12 +74,12 @@ Merged:
 
 Under review:
 
-- [prowler-cloud/prowler#13894](https://github.com/prowler-cloud/prowler/pull/13894) — ENS (RD 311/2022, CCN-STIC-885B/C/D) checks and compliance mappings for Microsoft 365.
-- [prowler-cloud/prowler#13913](https://github.com/prowler-cloud/prowler/pull/13913) — Bedrock guardrail content/prompt-attack filters check (CIS AWS 7.2.4).
-- [cloud-custodian/cloud-custodian#11467](https://github.com/cloud-custodian/cloud-custodian/pull/11467), [#11468](https://github.com/cloud-custodian/cloud-custodian/pull/11468) — ECS set-state across clusters; test environment loading.
-- [OWASP/MCP-Security-Testing-Guide#74](https://github.com/OWASP/MCP-Security-Testing-Guide/pull/74) — MCP ATLAS taxonomy mappings refresh.
-- [OWASP/AISVS#1303](https://github.com/OWASP/AISVS/pull/1303) — NIST SP 800-63-4 and unversioned OAuth 2.1 references in the 1.02-dev guide.
-- [GenAI-Security-Project/crosswalk#477](https://github.com/GenAI-Security-Project/crosswalk/pull/477) — DSGAI entry titles aligned to the official 2026 v1.0.
+- [prowler-cloud/prowler#13894](https://github.com/prowler-cloud/prowler/pull/13894) — ENS (RD 311/2022, CCN-STIC-885B/C/D) checks and compliance mappings for Microsoft 365 (opened 20 Dec 2026).
+- [prowler-cloud/prowler#13913](https://github.com/prowler-cloud/prowler/pull/13913) — Bedrock guardrail content/prompt-attack filters check (CIS AWS 7.2.4) (opened 22 Dec 2026).
+- [cloud-custodian/cloud-custodian#11467](https://github.com/cloud-custodian/cloud-custodian/pull/11467), [#11468](https://github.com/cloud-custodian/cloud-custodian/pull/11468) — ECS set-state across clusters; test environment loading (opened 25 Dec 2026).
+- [OWASP/MCP-Security-Testing-Guide#74](https://github.com/OWASP/MCP-Security-Testing-Guide/pull/74) — MCP ATLAS taxonomy mappings refresh (opened 20 Dec 2026).
+- [OWASP/AISVS#1303](https://github.com/OWASP/AISVS/pull/1303) — NIST SP 800-63-4 and unversioned OAuth 2.1 references in the 1.02-dev guide (opened 28 Dec 2026).
+- [GenAI-Security-Project/crosswalk#477](https://github.com/GenAI-Security-Project/crosswalk/pull/477) — DSGAI entry titles aligned to the official 2026 v1.0 (opened 25 Dec 2026).
 
 Open issue: OWASP AISVS
 [#1296](https://github.com/OWASP/AISVS/issues/1296), addressed by PR #1303
