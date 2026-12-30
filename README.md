@@ -8,7 +8,7 @@ IAM governance, third-party risk and cloud security. Defensive open-source
 security research in my own time, using agentic AI workflows with human
 verification: every finding below is public and checkable.
 
-**6 published GHSA advisories (2 High) · 12 merged OWASP PRs ·
+**6 published GHSA advisories (2 High) · 14 merged OWASP PRs ·
 contributions under review in Prowler, Cloud Custodian and OWASP.**
 
 ## Published security research
@@ -71,6 +71,9 @@ Merged:
   [#3372](https://github.com/OWASP/CheatSheetSeries/pull/3372).
 - [OWASP AI Security and Privacy Guide #353](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/353)
   — link-checker user-agent handling.
+- [OWASP AISVS #1303](https://github.com/OWASP/AISVS/pull/1303) — NIST SP
+  800-63-4 and unversioned OAuth 2.1 references in the 1.02-dev guide,
+  closing issue #1296 (merged 30 Dec 2026).
 
 Under review:
 
@@ -78,15 +81,13 @@ Under review:
 - [prowler-cloud/prowler#13913](https://github.com/prowler-cloud/prowler/pull/13913) — Bedrock guardrail content/prompt-attack filters check (CIS AWS 7.2.4) (opened 22 Dec 2026).
 - [cloud-custodian/cloud-custodian#11467](https://github.com/cloud-custodian/cloud-custodian/pull/11467), [#11468](https://github.com/cloud-custodian/cloud-custodian/pull/11468) — ECS set-state across clusters; test environment loading (opened 25 Dec 2026).
 - [OWASP/MCP-Security-Testing-Guide#74](https://github.com/OWASP/MCP-Security-Testing-Guide/pull/74) — MCP ATLAS taxonomy mappings refresh (opened 20 Dec 2026).
-- [OWASP/AISVS#1303](https://github.com/OWASP/AISVS/pull/1303) — NIST SP 800-63-4 and unversioned OAuth 2.1 references in the 1.02-dev guide (opened 28 Dec 2026).
 - [GenAI-Security-Project/crosswalk#477](https://github.com/GenAI-Security-Project/crosswalk/pull/477) — DSGAI entry titles aligned to the official 2026 v1.0 (opened 25 Dec 2026).
-
-Open issue: OWASP AISVS
-[#1296](https://github.com/OWASP/AISVS/issues/1296), addressed by PR #1303
-above.
 
 ## Selected projects
 
+- **[grc-control-mapping](https://github.com/GarciaVillenaLuis/grc-control-mapping)** —
+  ISO 27001:2022 / NIST CSF 2.0 / DORA control mapping as versioned CSV/JSON
+  with a coverage script.
 - **[threat-intel-watcher](https://github.com/GarciaVillenaLuis/threat-intel-watcher)** —
   vulnerability prioritisation with real data: CISA KEV catalogue plus FIRST
   EPSS scores, as a dated, actionable report.
@@ -99,7 +100,8 @@ More small tools, each stating its limitations on the first screen:
 [IAM policy linter](https://github.com/GarciaVillenaLuis/aws-iam-least-privilege-auditor) ·
 [Zero Trust maturity matrix](https://github.com/GarciaVillenaLuis/zero-trust-posture-matrix) ·
 [CIS evaluator](https://github.com/GarciaVillenaLuis/cloud-sec-benchmarks) ·
-[Sentinel KQL detections](https://github.com/GarciaVillenaLuis/azure-sentinel-kql-detection-rules)
+[Sentinel KQL detections](https://github.com/GarciaVillenaLuis/azure-sentinel-kql-detection-rules) ·
+[HTTP security header checker](https://github.com/GarciaVillenaLuis/Web-Security-Header-Checker-v2.1)
 
 ## How I work
 
